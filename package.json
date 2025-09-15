@@ -1,0 +1,23 @@
+{
+  "name": "houston-glass-leads",
+  "version": "1.0.0",
+  "description": "Houston-focused lead generation for Glass Strategies Safety Plus II hurricane glass",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "scrape:permits": "node scrapers/permits.js",
+    "scrape:businesses": "node scrapers/businesses.js",
+    "scrape:insurance": "node scrapers/insurance.js",
+    "analyze": "node analyze.js",
+    "export": "node export.js"
+  },
+  "dependencies": {
+    "playwright": "^1.40.0",
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.1",
+    "csv-writer": "^1.6.0",
+    "cheerio": "^1.0.0-rc.12",
+    "sqlite3": "^5.1.6",
+    "node-cron": "^3.0.3"
+  }
+}
